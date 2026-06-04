@@ -1,0 +1,29 @@
+# Unreal Engine — do not commit generated / local files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln.docstates
+*.suo
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives (optional — remove this line if you want Labwork2_Content.rar in the repo)
+*.rar
+*.zip
